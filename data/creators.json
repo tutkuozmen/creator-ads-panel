@@ -1,0 +1,21 @@
+{
+  "about": "One record per creator. Claude Code fills this from notes about a creator's rules, usage rights or how they work. Records marked as example are fictional.",
+  "fields": {
+    "key_rule": "The one thing to remember, shown highlighted",
+    "rights": "Usage rights for ads",
+    "notes": "What the team should know",
+    "updated": "YYYY-MM-DD",
+    "example": "true if fictional",
+    "sources": "Note ids the record comes from"
+  },
+  "creators": {
+    "Hannah Brown": {
+      "notes": "Has her own landing page (gruns.co/pages/inf-hannah-brown-talent-55), used by 11 of her 23 ads, with little personalization. Guess, not confirmed: the page tracks sales from her ads instead of a code, and she may also share it in her own posts for a commission.",
+      "sources": [
+        "n002"
+      ],
+      "updated": "2026-12-11",
+      "example": false
+    }
+  }
+}

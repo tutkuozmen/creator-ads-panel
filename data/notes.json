@@ -1,0 +1,40 @@
+{
+  "about": "Team notes on ads. Anyone on the team adds a note to an ad. Claude Code reads new notes and updates tasks.md and creators.md. Notes marked as example are fictional and only show how the panel works.",
+  "roles": {
+    "ads": "Media buyer",
+    "influencer": "Influencer marketing",
+    "manager": "Marketing manager"
+  },
+  "fields": {
+    "id": "Unique note id, e.g. n001",
+    "library_id": "Ad Library id of the ad the note is about",
+    "role": "ads | influencer | manager",
+    "date": "YYYY-MM-DD",
+    "text": "The note",
+    "example": "true if the note is fictional",
+    "status": "new | processed",
+    "outcome": "What Claude Code did with the note (filled when processed)"
+  },
+  "notes": [
+    {
+      "id": "n001",
+      "library_id": "1628525708786841",
+      "role": "ads",
+      "date": "2026-12-11",
+      "text": "Why is this one on top? It explains what's inside. The purple color, very cute, and \"anti-lazy gummies\". Grüns always talks to people like this. There's an audience along the lines of \"too lazy to take some fiber\", and Grüns has an interesting personality. This ad speaks in a way that fits it. That's probably why.",
+      "example": false,
+      "status": "processed",
+      "outcome": "Added to insights.md."
+    },
+    {
+      "id": "n002",
+      "library_id": "2231625437762371",
+      "role": "ads",
+      "date": "2026-12-11",
+      "text": "I looked at this landing page and didn't see much personalization. My guess is that it's about affiliate marketing. Instead of using a code, they use this ad's landing page, so they may be tracking the sales that come directly from these ads. The creator probably gets the same page too and promotes it in their own organic posts. If it brings in extra sales, the creator likely earns some commission.",
+      "example": false,
+      "status": "processed",
+      "outcome": "Added to Hannah Brown's creator record and to insights.md."
+    }
+  ]
+}
